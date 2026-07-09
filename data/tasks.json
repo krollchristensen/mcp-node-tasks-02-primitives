@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Forstå MCP primitives",
+    "priority": "high",
+    "done": false
+  },
+  {
+    "id": 2,
+    "title": "Teste serveren med MCP Inspector",
+    "priority": "medium",
+    "done": false
+  },
+  {
+    "id": 3,
+    "title": "Forklar forskellen på resource, tool og prompt",
+    "priority": "low",
+    "done": false
+  }
+]

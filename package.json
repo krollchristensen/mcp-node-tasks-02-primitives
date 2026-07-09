@@ -1,0 +1,14 @@
+{
+  "name": "mcp-node-tasks-02-primitives",
+  "version": "1.0.0",
+  "description": "MCP-server med resource, tool og prompt til en simpel task-applikation",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "inspect": "npx @modelcontextprotocol/inspector node src/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.0.0"
+  }
+}
